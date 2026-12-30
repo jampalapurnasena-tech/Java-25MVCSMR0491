@@ -1,4 +1,4 @@
-package labprogram.bankaccount03;
+package LabProgramsAll.bankaccount03;
 
 class BankAccount{
     private double balance;

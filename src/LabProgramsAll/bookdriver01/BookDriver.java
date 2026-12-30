@@ -1,4 +1,4 @@
-package LabPrograms.bookdriver01;
+package LabProgramsAll.bookdriver01;
 
 class Book {
 
